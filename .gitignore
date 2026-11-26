@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+graphify-out
+*.local
+
+# local AI tooling (not part of the site)
+.claude
+.agents
+skills-lock.json
