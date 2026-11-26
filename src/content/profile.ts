@@ -23,6 +23,8 @@ export const profile = {
   country: 'Philippines',
   countryCode: 'PH',
   yearsExperience: '9+',
+  /** Shown in the Contact section and emitted as `email` in JSON-LD. */
+  email: 'sheenaking2017.sa@gmail.com',
   /**
    * Public profiles. Each entry is shown in the hero/footer AND emitted as `sameAs` in JSON-LD.
    * Add real URLs only, e.g. { label: 'GitHub profile', href: 'https://github.com/…' }.

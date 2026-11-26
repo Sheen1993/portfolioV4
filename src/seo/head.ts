@@ -24,6 +24,7 @@ export function buildJsonLd() {
     familyName: profile.familyName,
     jobTitle: profile.jobTitle,
     url: SITE_URL,
+    email: `mailto:${profile.email}`,
     address: {
       '@type': 'PostalAddress',
       addressLocality: profile.locality,
